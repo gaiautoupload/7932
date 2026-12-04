@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03T18:17:13+08:00",
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T18:17:13+08:00",
   "7932": {
-    "weighted_avg_price": 212.79,
-    "change_pct": 14.90361250607484,
+    "weighted_avg_price": 254.05,
+    "change_pct": 19.390008928991033,
     "source": "TPEx EMdes010",
     "status": "fresh",
-    "freshness": "20261203",
-    "core_inventory_lots": 2125.1,
-    "core_inventory_change_pct": -1.99,
+    "freshness": "20261204",
+    "core_inventory_lots": 2227.65,
+    "core_inventory_change_pct": 4.83,
     "inventory_not_declining": true
   },
   "signals": {
-    "main_force": 64.0,
-    "external_catalyst": 68.9,
-    "ignition": 66.2
+    "main_force": 28.0,
+    "external_catalyst": 48.6,
+    "ignition": 37.3
   },
   "components": {
     "emc_2383": {
@@ -22,82 +22,81 @@
       "code": "2383",
       "name": "台光電 Direct Signal",
       "symbol": "2383.TW",
-      "date": "2026-12-03",
-      "price": 4595.0,
-      "change_pct": 9.928,
-      "return_5d_pct": 25.546,
-      "trend_20d_pct": 12.073,
-      "volume": 5802581,
-      "volume_ratio_20d": 1.114,
-      "breakout_20d": true,
-      "momentum_z": 1.313,
-      "daily_score": 76.3,
-      "five_day_score": 80.2,
+      "date": "2026-12-04",
+      "price": 4470.0,
+      "change_pct": -2.72,
+      "return_5d_pct": 23.994,
+      "trend_20d_pct": 17.016,
+      "volume": 6576207,
+      "volume_ratio_20d": 1.249,
+      "breakout_20d": false,
+      "momentum_z": -0.362,
+      "daily_score": 42.8,
+      "five_day_score": 78.6,
       "volume_score": 60,
-      "score": 77.0,
+      "score": 53.3,
       "source": "Yahoo Finance fallback",
       "source_url": "https://finance.yahoo.com/quote/2383.TW",
-      "timestamp": "2026-12-03T18:15:54+08:00",
-      "freshness": "2026-12-03",
+      "timestamp": "2026-12-04T18:15:55+08:00",
+      "freshness": "2026-12-04",
       "status": "fresh",
       "official_validated": false
     },
     "m8m9_proxy": {
       "name": "M8/M9 Proxy Index",
-      "change_pct": 7.086,
-      "return_5d_pct": 22.794,
-      "trend_20d_pct": -4.247,
-      "score": 66.8,
-      "up_count": 3,
+      "change_pct": -4.183,
+      "return_5d_pct": 16.676,
+      "trend_20d_pct": 1.965,
+      "score": 50.7,
+      "up_count": 1,
       "total_count": 4,
       "all_up": false,
       "alerts": [
-        "BROAD_UP",
-        "STRONG_CCL"
+        "WEAK_CCL"
       ],
       "missing_weight": 0.0,
       "confidence": "HIGH",
       "status": "fresh",
       "source": "weighted proxy basket",
       "source_url": "config/proxy_baskets.json",
-      "timestamp": "2026-12-03T18:15:55+08:00",
-      "freshness": "2026-12-03",
+      "timestamp": "2026-12-04T18:15:55+08:00",
+      "freshness": "2026-12-04",
       "constituents": [
         {
           "key": "taiwan_union_6274",
           "weight": 0.35,
-          "change_pct": 9.949,
-          "score": 69.7,
+          "change_pct": -3.944,
+          "score": 50.3,
           "status": "fresh"
         },
         {
           "key": "iteq_6213",
           "weight": 0.25,
-          "change_pct": 9.884,
-          "score": 73.7,
+          "change_pct": 3.351,
+          "score": 71.3,
           "status": "fresh"
         },
         {
           "key": "shengyi_600183",
           "weight": 0.25,
-          "change_pct": -1.477,
-          "score": 52.8,
+          "change_pct": -8.201,
+          "score": 36.7,
           "status": "fresh"
         },
         {
           "key": "doosan_000150",
           "weight": 0.15,
-          "change_pct": 10.015,
-          "score": 71.6,
+          "change_pct": -10.598,
+          "score": 40.9,
           "status": "fresh"
         }
       ]
     },
     "ppo_mppo": {
       "name": "PPO/MPPO Proxy / Event Signal",
-      "score": 58.9,
-      "proxy_change_pct": 0.801,
-      "proxy_score": 62.7,
+      "score": 37.6,
+      "proxy_change_pct": -6.908,
+      "proxy_score": 32.3,
       "event_score": 50.0,
       "actual_price_event": null,
       "active_events": [],
@@ -105,51 +104,50 @@
       "confidence": "MEDIUM",
       "source": "聖泉集團行情 + SSE 官方公告",
       "source_url": "https://www.sse.com.cn/",
-      "timestamp": "2026-12-03T18:17:13+08:00",
-      "freshness": "2026-12-03"
+      "timestamp": "2026-12-04T18:17:13+08:00",
+      "freshness": "2026-12-04"
     },
     "glass_proxy": {
       "name": "玻纖 / Low-Dk Material Sentiment",
-      "change_pct": 6.946,
-      "return_5d_pct": 19.166,
-      "trend_20d_pct": 11.681,
-      "score": 67.3,
-      "up_count": 2,
+      "change_pct": -4.461,
+      "return_5d_pct": 19.316,
+      "trend_20d_pct": 10.671,
+      "score": 48.0,
+      "up_count": 0,
       "total_count": 2,
-      "all_up": true,
+      "all_up": false,
       "alerts": [
-        "STRONG_CCL"
+        "WEAK_CCL"
       ],
       "missing_weight": 0.0,
       "confidence": "HIGH",
       "status": "fresh",
       "source": "weighted proxy basket",
       "source_url": "config/proxy_baskets.json",
-      "timestamp": "2026-12-03T18:15:56+08:00",
-      "freshness": "2026-12-03",
+      "timestamp": "2026-12-04T18:15:56+08:00",
+      "freshness": "2026-12-04",
       "constituents": [
         {
           "key": "fulltech_1815",
           "weight": 0.5,
-          "change_pct": 9.959,
-          "score": 73.6,
+          "change_pct": -5.283,
+          "score": 47.2,
           "status": "fresh"
         },
         {
           "key": "taiwan_glass_1802",
           "weight": 0.5,
-          "change_pct": 3.933,
-          "score": 61.1,
+          "change_pct": -3.639,
+          "score": 48.7,
           "status": "fresh"
         }
       ]
     }
   },
-  "signal": "BULLISH",
-  "signal_label": "🟢 偏多",
+  "signal": "NEUTRAL",
+  "signal_label": "🟡 中性",
   "alerts": [
-    "BROAD_UP",
-    "STRONG_CCL"
+    "WEAK_CCL"
   ],
   "quality": {
     "status": "ok",
