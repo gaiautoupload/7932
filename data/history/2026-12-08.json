@@ -1,20 +1,20 @@
 {
   "date": "2026-12-08",
-  "updated_at": "2026-12-08T18:17:00+08:00",
+  "updated_at": "2026-12-10T00:21:11+08:00",
   "7932": {
-    "weighted_avg_price": 220.36,
-    "change_pct": -4.461305007587249,
+    "weighted_avg_price": 219.49,
+    "change_pct": -0.39480849518969163,
     "source": "TPEx EMdes010",
-    "status": "fresh",
-    "freshness": "20261208",
-    "core_inventory_lots": 2305.06,
-    "core_inventory_change_pct": 5.1,
+    "status": "stale",
+    "freshness": "20261209",
+    "core_inventory_lots": 2310.36,
+    "core_inventory_change_pct": 0.23,
     "inventory_not_declining": true
   },
   "signals": {
     "main_force": 100.0,
-    "external_catalyst": 46.2,
-    "ignition": 75.8
+    "external_catalyst": 46.1,
+    "ignition": 75.7
   },
   "components": {
     "emc_2383": {
@@ -27,20 +27,20 @@
       "change_pct": -1.118,
       "return_5d_pct": -4.096,
       "trend_20d_pct": -8.82,
-      "volume": 4602886,
-      "volume_ratio_20d": 0.869,
+      "volume": 4613289,
+      "volume_ratio_20d": 0.871,
       "breakout_20d": false,
       "momentum_z": -0.147,
       "daily_score": 47.1,
       "five_day_score": 45.2,
       "volume_score": 45,
       "score": 46.7,
-      "source": "Yahoo Finance fallback",
-      "source_url": "https://finance.yahoo.com/quote/2383.TW",
-      "timestamp": "2026-12-08T18:15:53+08:00",
+      "source": "TWSE OpenAPI + Yahoo history",
+      "source_url": "https://openapi.twse.com.tw/",
+      "timestamp": "2026-12-10T00:19:38+08:00",
       "freshness": "2026-12-08",
       "status": "fresh",
-      "official_validated": false
+      "official_validated": true
     },
     "m8m9_proxy": {
       "name": "M8/M9 Proxy Index",
@@ -59,7 +59,7 @@
       "status": "fresh",
       "source": "weighted proxy basket",
       "source_url": "config/proxy_baskets.json",
-      "timestamp": "2026-12-08T18:15:54+08:00",
+      "timestamp": "2026-12-10T00:19:39+08:00",
       "freshness": "2026-12-08",
       "constituents": [
         {
@@ -100,11 +100,11 @@
       "event_score": 50.0,
       "actual_price_event": null,
       "active_events": [],
-      "status": "partial",
-      "confidence": "MEDIUM",
+      "status": "fresh",
+      "confidence": "HIGH",
       "source": "聖泉集團行情 + SSE 官方公告",
       "source_url": "https://www.sse.com.cn/",
-      "timestamp": "2026-12-08T18:17:00+08:00",
+      "timestamp": "2026-12-10T00:21:11+08:00",
       "freshness": "2026-12-08"
     },
     "glass_proxy": {
@@ -112,7 +112,7 @@
       "change_pct": -0.785,
       "return_5d_pct": -11.602,
       "trend_20d_pct": -13.83,
-      "score": 43.8,
+      "score": 42.7,
       "up_count": 1,
       "total_count": 2,
       "all_up": false,
@@ -122,14 +122,14 @@
       "status": "fresh",
       "source": "weighted proxy basket",
       "source_url": "config/proxy_baskets.json",
-      "timestamp": "2026-12-08T18:15:55+08:00",
+      "timestamp": "2026-12-10T00:19:39+08:00",
       "freshness": "2026-12-08",
       "constituents": [
         {
           "key": "fulltech_1815",
           "weight": 0.5,
           "change_pct": 0.442,
-          "score": 47.4,
+          "score": 45.1,
           "status": "fresh"
         },
         {
