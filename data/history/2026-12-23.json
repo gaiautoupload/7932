@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T18:16:53+08:00",
+  "7932": {
+    "weighted_avg_price": 167.04,
+    "change_pct": -0.2269740771711835,
+    "source": "TPEx EMdes010",
+    "status": "fresh",
+    "freshness": "20261223",
+    "core_inventory_lots": 2334.86,
+    "core_inventory_change_pct": 0.06,
+    "inventory_not_declining": true
+  },
+  "signals": {
+    "main_force": 44.0,
+    "external_catalyst": 32.4,
+    "ignition": 38.8
+  },
+  "components": {
+    "emc_2383": {
+      "key": "emc_2383",
+      "code": "2383",
+      "name": "台光電 Direct Signal",
+      "symbol": "2383.TW",
+      "date": "2026-12-23",
+      "price": 3090.0,
+      "change_pct": -8.85,
+      "return_5d_pct": -18.146,
+      "trend_20d_pct": -7.899,
+      "volume": 4297938,
+      "volume_ratio_20d": 0.857,
+      "breakout_20d": false,
+      "momentum_z": -1.44,
+      "daily_score": 21.2,
+      "five_day_score": 23.6,
+      "volume_score": 45,
+      "score": 28.1,
+      "source": "Yahoo Finance fallback",
+      "source_url": "https://finance.yahoo.com/quote/2383.TW",
+      "timestamp": "2026-12-23T18:15:49+08:00",
+      "freshness": "2026-12-23",
+      "status": "fresh",
+      "official_validated": false
+    },
+    "m8m9_proxy": {
+      "name": "M8/M9 Proxy Index",
+      "change_pct": -7.309,
+      "return_5d_pct": -9.055,
+      "trend_20d_pct": -7.759,
+      "score": 30.9,
+      "up_count": 1,
+      "total_count": 4,
+      "all_up": false,
+      "alerts": [
+        "WEAK_CCL"
+      ],
+      "missing_weight": 0.0,
+      "confidence": "HIGH",
+      "status": "fresh",
+      "source": "weighted proxy basket",
+      "source_url": "config/proxy_baskets.json",
+      "timestamp": "2026-12-23T18:15:50+08:00",
+      "freshness": "2026-12-23",
+      "constituents": [
+        {
+          "key": "taiwan_union_6274",
+          "weight": 0.35,
+          "change_pct": -9.912,
+          "score": 24.1,
+          "status": "fresh"
+        },
+        {
+          "key": "iteq_6213",
+          "weight": 0.25,
+          "change_pct": -9.989,
+          "score": 28.0,
+          "status": "fresh"
+        },
+        {
+          "key": "shengyi_600183",
+          "weight": 0.25,
+          "change_pct": -6.194,
+          "score": 29.2,
+          "status": "fresh"
+        },
+        {
+          "key": "doosan_000150",
+          "weight": 0.15,
+          "change_pct": 1.372,
+          "score": 54.1,
+          "status": "fresh"
+        }
+      ]
+    },
+    "ppo_mppo": {
+      "name": "PPO/MPPO Proxy / Event Signal",
+      "score": 43.0,
+      "proxy_change_pct": -1.954,
+      "proxy_score": 40.0,
+      "event_score": 50.0,
+      "actual_price_event": null,
+      "active_events": [],
+      "status": "partial",
+      "confidence": "MEDIUM",
+      "source": "聖泉集團行情 + SSE 官方公告",
+      "source_url": "https://www.sse.com.cn/",
+      "timestamp": "2026-12-23T18:16:53+08:00",
+      "freshness": "2026-12-23"
+    },
+    "glass_proxy": {
+      "name": "玻纖 / Low-Dk Material Sentiment",
+      "change_pct": -6.971,
+      "return_5d_pct": -7.425,
+      "trend_20d_pct": -14.618,
+      "score": 31.5,
+      "up_count": 0,
+      "total_count": 2,
+      "all_up": false,
+      "alerts": [
+        "WEAK_CCL"
+      ],
+      "missing_weight": 0.0,
+      "confidence": "HIGH",
+      "status": "fresh",
+      "source": "weighted proxy basket",
+      "source_url": "config/proxy_baskets.json",
+      "timestamp": "2026-12-23T18:15:50+08:00",
+      "freshness": "2026-12-23",
+      "constituents": [
+        {
+          "key": "fulltech_1815",
+          "weight": 0.5,
+          "change_pct": -8.282,
+          "score": 28.8,
+          "status": "fresh"
+        },
+        {
+          "key": "taiwan_glass_1802",
+          "weight": 0.5,
+          "change_pct": -5.66,
+          "score": 34.1,
+          "status": "fresh"
+        }
+      ]
+    }
+  },
+  "signal": "RISK_OFF",
+  "signal_label": "🔴 轉弱",
+  "alerts": [
+    "WEAK_CCL"
+  ],
+  "quality": {
+    "status": "ok",
+    "errors": [],
+    "stock_count": 8,
+    "expected_stock_count": 8
+  }
+}
